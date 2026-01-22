@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+    padding: 20px;
+}
+
+.dashboard {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    gap: 20px;
+}
+
+.header {
+    background: linear-gradient(135deg, #5b7cfa, #6a5cff);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.header h1 {
+    font-size: 28px;
+}
+
+.user-card,
+.balance-card,
+.transactions {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.user-card h2,
+.balance-card h2,
+.transactions h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.balance-card h1 {
+    font-size: 36px;
+    color: #2ecc71;
+}
+
+.transactions ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.transactions li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.transactions li:last-child {
+    border-bottom: none;
+}
+
+.amount {
+    font-weight: bold;
+}
+
+.credit {
+    color: #2ecc71;
+}
+
+.debit {
+    color: #e74c3c;
+}

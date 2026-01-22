@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Finance Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <div class="dashboard">
+        <header class="header">
+            <h1>Fam Finance</h1>
+            <p>Smart money overview</p>
+        </header>
+
+        <section class="user-card">
+            <h2>User Profile</h2>
+            <p id="username">Loading...</p>
+            <p id="email"></p>
+        </section>
+
+        <section class="balance-card">
+            <h2>Account Balance</h2>
+            <h1 id="balance">₹ 0</h1>
+        </section>
+
+        <section class="transactions">
+            <h2>Recent Transactions</h2>
+            <ul id="transaction-list"></ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
